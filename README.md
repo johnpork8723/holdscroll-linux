@@ -1,6 +1,6 @@
 # holdscroll
 
-A tiny Linux program: **hold the middle mouse button to scroll down continuously, at high speed.**
+A tiny Linux x86_64 program: **hold the middle mouse button to scroll down continuously, at high speed.**
 
 Useful when you need fast, repeated scroll-wheel inputs, for example in games or tools where a manual wheel is too slow.
 
